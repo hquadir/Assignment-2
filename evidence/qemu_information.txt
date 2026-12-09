@@ -1,0 +1,15 @@
+=== QEMU VERSION ===
+QEMU emulator version 6.2.0 (Debian 1:6.2+dfsg-2ubuntu6.32)
+Copyright (c) 2003-2021 Fabrice Bellard and the QEMU Project developers
+=== QEMU DISK UTILITY ===
+qemu-img version 6.2.0 (Debian 1:6.2+dfsg-2ubuntu6.32)
+Copyright (c) 2003-2021 Fabrice Bellard and the QEMU Project developers
+=== AVAILABLE ACCELERATORS ===
+Accelerators supported in QEMU binary:
+tcg
+kvm
+=== KVM PERMISSIONS ===
+crw-rw----+ 1 root kvm 10, 232 Dec  7 20:58 /dev/kvm
+=== AVAILABLE HOME STORAGE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda6       315G  144G  155G  49% /home
